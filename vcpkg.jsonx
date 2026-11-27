@@ -61,6 +61,7 @@
     "libssh2",
     "lz4",
     "magic-enum",
+    "miniz",
     "nlohmann-json",
     "nu-book-zxing-cpp",
     "octomap",
